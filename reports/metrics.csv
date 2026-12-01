@@ -1,0 +1,4 @@
+,MAPE_%,MAE_MW,RMSE_MW,bias_MW
+XGBoost,6.035,1904.31,2544.307,187.683
+Same hour yesterday,7.322,2300.076,3134.178,-14.909
+Same hour last week,10.992,3511.18,4793.982,-67.036

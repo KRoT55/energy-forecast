@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+*.egg-info/
+reports/test_predictions.csv

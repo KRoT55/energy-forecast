@@ -1,0 +1,13 @@
+{
+  "train_hours": 122375,
+  "test_hours": 13897,
+  "test_from": "2017-01-01",
+  "test_to": "2018-08-03",
+  "best_iteration": 281,
+  "mape_xgb": 6.03,
+  "mape_best_naive": 7.32,
+  "improvement_pct": 17.6,
+  "worst_hour": 16,
+  "worst_hour_mape": 6.75,
+  "top_feature": "lag_24h"
+}
